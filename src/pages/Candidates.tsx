@@ -256,7 +256,7 @@ export default function Candidates() {
       </div>
 
       {/* Upload Area */}
-      {/* <div
+      <div
         onClick={handleUploadClick}
         onDragOver={(e) => e.preventDefault()}
         onDrop={(e) => {
@@ -305,7 +305,7 @@ export default function Candidates() {
         <p style={{ fontSize: '0.75rem', color: 'var(--gray-500)' }}>
           {selectedJobId ? 'or click to browse (PDF, DOC, DOCX)' : 'Use the dropdown above to select a job'}
         </p>
-      </div> */}
+      </div>
 
       {/* Hidden file input for bulk uploads */}
       <input
@@ -512,7 +512,7 @@ export default function Candidates() {
                           </Link>
                         ) : candidate.status === 'pending_interview' || candidate.status === 'invited' ? (
                           <div style={{ display: 'flex', gap: '0.25rem' }}>
-                            {/* {(!candidate.resumeUrl && !candidate.resume?.url) && (
+                            {(!candidate.resumeUrl && !candidate.resume?.url) && (
                               <button
                                 className="btn btn-sm btn-ghost"
                                 style={{ padding: '0.25rem 0.625rem', fontSize: '0.8rem' }}
@@ -520,7 +520,7 @@ export default function Candidates() {
                               >
                                 <Upload size={14} /> Upload Resume
                               </button>
-                            )} */}
+                            )}
                             <button className="btn btn-sm btn-secondary" style={{ padding: '0.25rem 0.625rem', fontSize: '0.8rem' }}>
                               <Mail size={14} /> Resend Invite
                             </button>
@@ -538,7 +538,7 @@ export default function Candidates() {
                               </Link>
                             )}
 
-                            {/* {(!candidate.resumeUrl && !candidate.resume?.url) && (
+                            {(!candidate.resumeUrl && !candidate.resume?.url) && (
                               <button
                                 className="btn btn-sm btn-ghost"
                                 style={{ padding: '0.25rem 0.625rem', fontSize: '0.8rem' }}
@@ -546,7 +546,7 @@ export default function Candidates() {
                               >
                                 <Upload size={14} /> Upload Resume
                               </button>
-                            )} */}
+                            )}
                           </div>
                         )}
                         <div style={{ position: 'relative' }}>
