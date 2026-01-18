@@ -120,7 +120,7 @@ export default function JobDNA() {
           }
         }
       });
-      
+
       await api.jobs.update(job._id, {
         status: 'draft',
         jobDNA: updatedJobDNA
@@ -244,7 +244,7 @@ export default function JobDNA() {
         <div className="card" style={{ padding: '1rem', background: 'var(--white)' }}>
           <h3 style={{ fontWeight: 600, fontSize: '1rem', marginBottom: '0.75rem', color: 'var(--gray-900)' }}>DNA Quality</h3>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', marginBottom: '0.75rem' }}>
-            <div style={{ width: '60px', height: '60px', borderRadius: '50%', background: 'linear-gradient(135deg, #E91E63 0%, #6366F1 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}><span style={{ color: 'white', fontWeight: 700, fontSize: '1.25rem' }}>{totalTraits}</span></div>
+            <div style={{ width: '60px', height: '60px', borderRadius: '50%', background: 'linear-gradient(135deg, #E91E63 0%, #6366F1 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}><span style={{ color: 'white', fontWeight: 700, fontSize: '1.0rem' }}>{totalTraits}</span></div>
             <div><p style={{ fontWeight: 600, color: 'var(--gray-900)', fontSize: '1rem' }}>Total Traits</p><p style={{ fontSize: '0.85rem', color: 'var(--gray-500)' }}>Across all dimensions</p></div>
           </div>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.25rem' }}>
@@ -267,10 +267,10 @@ export default function JobDNA() {
   );
 }
 
-function DNASection({ title, dimension, traits, color, editingTrait, setEditingTrait, onUpdate, editedTraits }: { 
-  title: string; 
+function DNASection({ title, dimension, traits, color, editingTrait, setEditingTrait, onUpdate, editedTraits }: {
+  title: string;
   dimension: string;
-  traits: DNATrait[]; 
+  traits: DNATrait[];
   color: string;
   editingTrait: string | null;
   setEditingTrait: (id: string | null) => void;
@@ -298,14 +298,14 @@ function DNASection({ title, dimension, traits, color, editingTrait, setEditingT
           {displayTraits.map((trait, i) => {
             const currentTrait = getTrait(trait);
             const isEditing = editingTrait === `${dimension}-${trait.id}`;
-            
+
             return (
-              <div 
-                key={trait.id || i} 
-                style={{ 
-                  padding: '0.75rem', 
-                  background: isEditing ? 'rgba(245, 158, 11, 0.05)' : 'var(--gray-50)', 
-                  borderRadius: '0.5rem', 
+              <div
+                key={trait.id || i}
+                style={{
+                  padding: '0.75rem',
+                  background: isEditing ? 'rgba(245, 158, 11, 0.05)' : 'var(--gray-50)',
+                  borderRadius: '0.5rem',
                   border: isEditing ? '2px solid #F59E0B' : '1px solid var(--gray-200)',
                   cursor: 'pointer',
                   transition: 'all 0.2s'
@@ -333,7 +333,7 @@ function DNASection({ title, dimension, traits, color, editingTrait, setEditingT
                       }}
                     />
                   ) : (
-                    <span style={{ fontSize: '1.25rem', fontWeight: 500, color: 'var(--gray-900)' }}>{currentTrait.name}</span>
+                    <span style={{ fontSize: '1.0rem', fontWeight: 500, color: 'var(--gray-900)' }}>{currentTrait.name}</span>
                   )}
                   <select
                     value={currentTrait.importance}
@@ -375,7 +375,7 @@ function DNASection({ title, dimension, traits, color, editingTrait, setEditingT
                     }}
                   />
                 ) : (
-                  <p style={{ fontSize: '1.1rem', color: 'var(--gray-500)', lineHeight: 1.5 }}>{currentTrait.description}</p>
+                  <p style={{ fontSize: '0.95rem', color: 'var(--gray-500)', lineHeight: 1.5 }}>{currentTrait.description}</p>
                 )}
               </div>
             );

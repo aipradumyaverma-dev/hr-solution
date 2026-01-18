@@ -275,7 +275,7 @@ export default function CreateJob() {
       ) : (
         <div style={{ maxWidth: '700px' }}>
           <div style={{ marginBottom: '2rem' }}>
-            <h1 style={{ fontSize: '1.75rem', fontWeight: 700, marginBottom: '0.5rem', color: 'var(--gray-900)' }}>Job Details</h1>
+            <h1 style={{ fontSize: '1.5rem', fontWeight: 700, marginBottom: '0.5rem', color: 'var(--gray-900)' }}>Job Details</h1>
             <p style={{ color: 'var(--gray-500)' }}>Complete the job details to generate Job DNA</p>
           </div>
 
